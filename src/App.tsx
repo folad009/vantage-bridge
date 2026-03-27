@@ -18,7 +18,7 @@ import {
   X,
   ChevronUp
 } from 'lucide-react';
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 
 export default function App() {
@@ -197,7 +197,7 @@ export default function App() {
                 Growth Advisory
               </span>
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 mb-8 leading-[1.1]">
-                Build a Business That Can <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-500">Scale Without You</span>
+                Build a Business That Can <span className="text-transparent bg-clip-text bg-linear-to-r from-indigo-600 to-blue-500">Scale Without You</span>
               </h1>
               <p className="text-xl text-slate-600 mb-10 leading-relaxed max-w-2xl mx-auto">
                 We design and implement the systems that bring structure, clarity, and consistent growth to your business.
@@ -238,9 +238,9 @@ export default function App() {
             <div className="relative">
               <div className="absolute inset-0 bg-indigo-100 rounded-3xl transform translate-x-4 translate-y-4 -z-10"></div>
               <img 
-                src="https://picsum.photos/seed/teamwork/800/600" 
+                src="/images/vantage-bridge-1.jpg" 
                 alt="Our Team" 
-                className="rounded-3xl shadow-lg w-full object-cover aspect-video lg:aspect-[4/3]"
+                className="rounded-3xl shadow-lg w-full object-cover aspect-video lg:aspect-4/3"
                 referrerPolicy="no-referrer"
               />
             </div>
@@ -359,7 +359,7 @@ export default function App() {
                 We work with founders building in FMCG and manufacturing, businesses trying to move from hustle to structure, growth-stage companies that need better systems, and organisations looking to improve performance and access to opportunities.
               </p>
               <img 
-                src="https://picsum.photos/seed/meeting/800/600" 
+                src="/images/vantage-bridge-2.jpg" 
                 alt="Team working together" 
                 className="rounded-2xl opacity-80"
                 referrerPolicy="no-referrer"
